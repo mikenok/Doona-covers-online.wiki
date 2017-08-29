@@ -8,4 +8,4 @@ Away in the user on the cover include, the place in the incorporated must be reg
 
 Ultimately, the greatest method to obtain a quality quilt include requires you to ensure the price is essential contraindications on the frequency of use and also a necessity for cosmetic attraction. Expand one of the most cash on the inside most visible or applied beds inside the home, and buying a top quality quilt project that can withstand repeated use without difficulty and comfort and design.
 
-Top quality Quilts and Bedding Below here [doona covers online](http://www.manchestercollection.com.au/bedroom/quilt-covers/)
+Top quality Quilts and Bedding Below here [cushions Australia](http://www.manchestercollection.com.au/cushions-online)
